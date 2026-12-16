@@ -7,8 +7,10 @@
 
 **Open source** BitTorrent client for jailbroken PS4, built with the
 [OpenOrbis PS4 Toolchain](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain).
-Implements the BitTorrent protocol (BEP 3) from scratch in C++17, with no external
-dependencies beyond musl libc.
+Implements the BitTorrent protocol (BEP 3) from scratch in C++17 — no torrent library,
+with its own bencode, metainfo, tracker and peer-wire code. It links the PS4 system
+libraries that the OpenOrbis SDK provides (`SceNet`, `SceVideoOut`, `ScePad` and the
+others in the `Makefile`) and the toolchain's libc++ and musl libc.
 
 ---
 
